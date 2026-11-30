@@ -604,7 +604,8 @@ if ( ! class_exists( 'GFCiviCRM\ExportAddOn' ) ) {
             }
 
             $import_directory    = "$docroot/$directory_base";
-            $fp_import_directory = "$docroot/$directory_base";
+            // Form Processor files are exported to, and imported by do_import() from, the form-processors subfolder.
+            $fp_import_directory = "$docroot/$directory_base/form-processors";
 
             GFExport::page_header();
 
